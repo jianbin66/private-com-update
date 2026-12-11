@@ -1,1 +1,1 @@
-{"versionCode":24,"versionName":"0.3","url":"https://raw.githubusercontent.com/jianbin66/private-com-update/main/private-com-latest.apk","notes":"v0.3/vc7：修复语音解密失败，新增功能自检。"}
+{"versionCode":25,"versionName":"0.3","url":"https://raw.githubusercontent.com/jianbin66/private-com-update/main/private-com-latest.apk","notes":"v0.3/vc8：统一内置解密，全部后端同时接收，哪个平台发的都能解。"}
