@@ -1,1 +1,1 @@
-{"versionCode":22,"versionName":"0.3","url":"https://raw.githubusercontent.com/jianbin66/private-com-update/main/private-com-latest.apk","notes":"v0.3/vc5：新增 Supabase 备后端；设置页可复制分享下载地址；支持自动更新。"}
+{"versionCode":23,"versionName":"0.3","url":"https://raw.githubusercontent.com/jianbin66/private-com-update/main/private-com-latest.apk","notes":"v0.3/vc6：修复语音解密失败，解密集成到 App 本地完成。"}
